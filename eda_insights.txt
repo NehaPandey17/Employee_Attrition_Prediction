@@ -1,0 +1,11 @@
+EDA Findings
+
+1. Total Employees: 1470
+2. Employees Left: 237
+3. Employees Stayed: 1233
+4. Attrition Rate: 16.1%
+
+Key Observations:
+- Dataset is imbalanced, with most employees staying.
+- Attrition prediction requires special handling of class imbalance.
+- Further analysis will examine the impact of overtime, job satisfaction, work-life balance, and income on employee attrition.
